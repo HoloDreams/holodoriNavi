@@ -3,6 +3,14 @@
   text-align: center;
 }
 
+.score-judge-width-table td.judge-width-unknown {
+  background-image: linear-gradient(to top right,
+    transparent calc(50% - 0.5px),
+    #78909c calc(50% - 0.5px),
+    #78909c calc(50% + 0.5px),
+    transparent calc(50% + 0.5px));
+}
+
 h2 {
   font-size: 28px;
   color: #3f3f3f;

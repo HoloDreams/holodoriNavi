@@ -169,7 +169,7 @@
       <div class="operation-block fade-in-up judge-width-section">
         <div class="score-table-wrap">
           <table class="score-table score-judge-width-table">
-            <caption>判定幅</caption>
+            <caption>判定幅（参考値・要検証）</caption>
             <thead>
               <tr>
                 <th>ノーマル</th>
@@ -180,28 +180,28 @@
             <tbody>
               <tr>
                 <td>PERFECT</td>
-                <td>±50ms</td>
-                <td>±?</td>
+                <td>−66.67〜＋50 ms</td>
+                <td>−133.33〜＋116.67 ms</td>
               </tr>
               <tr>
                 <td>GREAT</td>
-                <td>±66.67ms</td>
-                <td>±?</td>
+                <td>−100〜＋83.33 ms</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>GOOD</td>
-                <td>±133.33ms</td>
-                <td>±?</td>
+                <td>−133.33〜＋116.67 ms</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>BAD</td>
-                <td>±150ms</td>
-                <td>±?</td>
+                <td>−150〜＋133.33 ms</td>
+                <td>−150〜＋133.33 ms</td>
               </tr>
               <tr>
                 <td>MISS</td>
-                <td>-158.33ms~</td>
-                <td>±?</td>
+                <td>約＋150 ms〜</td>
+                <td>約＋150 ms〜</td>
               </tr>
             </tbody>
             <thead>
@@ -214,33 +214,33 @@
             <tbody>
               <tr>
                 <td>PERFECT</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td>−100〜＋83.33 ms</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>GREAT</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>GOOD</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>BAD</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td>−150〜＋133.33 ms</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>MISS</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td>約＋150 ms〜</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
             </tbody>
             <thead>
               <tr>
-                <th>ロングノーツ</th>
+                <th>ロングノーツ（始点）</th>
                 <th>通常</th>
                 <th>アクセント</th>
               </tr>
@@ -248,31 +248,32 @@
             <tbody>
               <tr>
                 <td>PERFECT</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td>−66.67〜＋50 ms</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>GREAT</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td>−100〜＋83.33 ms</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>GOOD</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td>−133.33〜＋116.67 ms</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>BAD</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td>−150〜＋133.33 ms</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
               <tr>
                 <td>MISS</td>
-                <td>±?</td>
-                <td>±?</td>
+                <td>約＋150 ms〜</td>
+                <td class="judge-width-unknown" aria-label="未確認"></td>
               </tr>
             </tbody>
           </table>
+          <p>−は早押し、＋は遅押しです。MISSは押さずに通過したときの目安で、BADの遅押し側の上限に60 FPS換算の1フレーム（約16.67 ms）を足しています。斜線の欄とPERFECT+は未確認です。</p>
         </div>
       </div>
     </div>
